@@ -1,8 +1,8 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Cart from './pages/Cart'; // استدعاء صفحة السلة 
 import { CartProvider } from './context/CartContext'; // استدعاء المزود
-import Header from './components/Header';
-import Footer from './components/Footer';
+import Header from './components/Head'; // استدعاء الهيدر
+import Footer from './components/Foot';
 import Home from './pages/Home';
 import ProductDetails from './pages/ProductDetails';
 import Checkout from './pages/Checkout';
