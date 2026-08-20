@@ -6,6 +6,7 @@ import Footer from './components/Foot';
 import Home from './pages/Home';
 import ProductDetails from './pages/ProductDetails';
 import Checkout from './pages/Checkout';
+import { Analytics } from "@vercel/analytics/next"
 
 export default function App() {
   return (
@@ -23,6 +24,7 @@ export default function App() {
             </Routes>
           </main>
           <Footer />
+          <Analytics />
         </div>
       </Router>
     </CartProvider>
